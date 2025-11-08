@@ -1,0 +1,2 @@
+# mineserv
+servidor principal
